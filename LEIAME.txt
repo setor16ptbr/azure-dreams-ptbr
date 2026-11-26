@@ -1,0 +1,363 @@
+================================================================================
+
+     ####  #####  #####   ###   ####        #     ###
+    #      #        #    #   #  #   #      ##    #
+     ###   ###      #    #   #  ####        #    ####
+        #  #        #    #   #  #  #        #    #   #
+    ####   #####    #     ###   #   #      ###    ###
+
+                          S E T O R   1 6
+                 traduções de jogos para o português
+
+================================================================================
+
+                    AZURE DREAMS - PORTUGUÊS DO BRASIL
+                              versão 1.0
+                         26 de novembro de 2026
+
+================================================================================
+ ÍNDICE
+================================================================================
+
+  1. O jogo
+  2. Sobre esta tradução
+  3. O que você precisa
+  4. Como aplicar o patch
+  5. Notas de tradução (para puristas)
+  6. Problemas conhecidos e limitações
+  7. Detalhes técnicos
+  8. Uso de inteligência artificial
+  9. Créditos e agradecimentos
+ 10. Histórico de versões
+ 11. Aviso legal
+
+================================================================================
+ 1. O JOGO
+================================================================================
+
+  Título .......... Azure Dreams (no Japão: Other Life: Azure Dreams)
+  Plataforma ...... Sony PlayStation
+  Desenvolvedora .. Konami Computer Entertainment Tokyo (KCET)
+  Publicadora ..... Konami
+  Lançamento ...... 1997 (Japão), 1998 (EUA)
+  Gênero .......... RPG de masmorra (roguelike) com simulação de cidade
+  Versão base ..... EUA, SLUS-00614
+
+  No meio do deserto fica Monsbaiya, uma cidade que enriqueceu vendendo
+  monstros. Ao lado dela se ergue a Torre dos Monstros, um labirinto que muda
+  a cada visita e guarda ovos de monstro que valem fortunas. Koh, filho de um
+  domador lendário que morreu cedo, completa quinze anos e finalmente pode
+  entrar. Com o Kewne, um familiar que fala, ele sobe andar por andar,
+  choca ovos, treina monstros e, de volta à cidade, investe o que ganha em
+  construções, compras e no coração das moças de Monsbaiya.
+
+================================================================================
+ 2. SOBRE ESTA TRADUÇÃO
+================================================================================
+
+  Todo o texto do jogo foi traduzido:
+
+    - diálogos da cidade e da Torre, eventos e todas as conversas com as
+      personagens;
+    - menus, itens, magias, monstros, descrições e mensagens de batalha;
+    - o Livro dos Monstros (enciclopédia) inteiro;
+    - tela de nome (com letras acentuadas no teclado), cartão de memória,
+      menu de opções, tela de carregamento e minijogos (piscina, corrida
+      de monstros...);
+    - os gráficos com texto: menu da Torre, título, HUD da Torre, ícones de
+      loja e de Sim/Não;
+    - a abertura narrada, legendada em português dentro do próprio vídeo.
+
+  A fonte do jogo não tinha acentos. Ela foi redesenhada com á à â ã é ê í ó
+  ô õ ú ç (maiúsculas e minúsculas) e o jogo foi alterado para usá-los,
+  inclusive no nome que você digita para o herói.
+
+  A tradução foi feita com ajuda de IA e revisada por uma pessoa; a seção 8
+  explica quem fez o quê.
+
+  Ficaram como no original, de propósito: os nomes dos monstros e dos
+  personagens, os nomes da equipe nos créditos, o logo, e a maior parte das
+  sugestões de nome do botão DIC (ver seção 5).
+
+================================================================================
+ 3. O QUE VOCÊ PRECISA
+================================================================================
+
+  Uma imagem do disco americano, em .bin/.cue com uma faixa só:
+
+    Azure Dreams (USA)  [SLUS-00614]
+    Arquivo .bin: 298.576.992 bytes (1 faixa, MODE2/2352)
+      CRC32 : 7B0C5F60
+      MD5   : 9f0afe31a2993af90e43a5ff3139e331
+      SHA-1 : fab68454be5e4e48f7a43ac797cc8c47325c6a20
+
+  Confira o seu arquivo antes de aplicar (por exemplo, no site
+  https://www.romhacking.net/hash/ ou com qualquer programa de checksum). Se
+  o CRC32 for outro, o patch não vai funcionar: arrume um dump certo.
+
+  As versões japonesa e europeia NÃO servem.
+
+================================================================================
+ 4. COMO APLICAR O PATCH
+================================================================================
+
+  O pacote traz o mesmo patch em dois formatos. Use um só.
+
+  a) xdelta (recomendado)
+     Arquivo: Azure Dreams (USA) [PT-BR v1.0] (Setor 16).xdelta
+
+     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
+       Escolha o .bin original em "ROM file", o .xdelta em "Patch file" e
+       clique em "Apply patch".
+     - No Windows: Delta Patcher. Original em "Original file", o .xdelta em
+       "XDelta patch", clique em "Apply patch".
+     - Na linha de comando:
+         xdelta3 -d -s "Azure Dreams.bin" \
+           "Azure Dreams (USA) [PT-BR v1.0] (Setor 16).xdelta" \
+           "Azure Dreams PT-BR.bin"
+
+  b) PPF 3.0 (formato clássico do PlayStation)
+     Arquivo: Azure Dreams (USA) [PT-BR v1.0] (Setor 16).ppf
+
+     - Rom Patcher JS (como acima) ou PPF-O-Matic 3.
+     - Atenção: o PPF grava em cima do arquivo. Faça uma cópia do .bin antes.
+
+  Depois de aplicar:
+
+    O .bin traduzido deve ter:
+      CRC32 : A8CFA496
+      SHA-1 : a2e880d6366c0147cf770b7f3cd8f00fc34ab7bb
+
+    O .cue precisa apontar para o .bin traduzido. Se você mudou o nome do
+    arquivo, abra o .cue num editor de texto e troque o nome na linha FILE:
+
+      FILE "Azure Dreams PT-BR.bin" BINARY
+        TRACK 01 MODE2/2352
+          INDEX 01 00:00:00
+
+    Abra o .cue no emulador. A tela de título deve mostrar "Novo Jogo /
+    Continuar / Opções" e, abaixo do logo, "Português do Brasil · v1.0".
+
+  Saves do cartão de memória da versão americana funcionam na tradução.
+  Evite carregar save states (estados salvos do emulador) feitos na versão
+  em inglês: prefira continuar a partir de um save do cartão.
+
+================================================================================
+ 5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
+================================================================================
+
+  A regra foi ser fiel ao original japonês, que usamos como referência
+  sempre que estava no disco, e não ao inglês, que corta e aplaina muitas
+  piadas. Adaptar só quando a piada ou a referência não existiria em
+  português. Tudo o que foi adaptado está listado abaixo, com o original ao
+  lado, para você julgar.
+
+  5.1 O que NÃO mudou
+
+    - Nomes dos personagens: Koh, Kewne, Selfi, Nico, Patty, Vivian, Mia,
+      Cherrl, Fur, Weedy, Ghosh, Guy, Beldo e todos os outros.
+    - Nomes das espécies de monstro (KEWNE, NAPLASS, MANDARA, BARONG...),
+      em maiúsculas como no original.
+    - Monsbaiya e as palavras inventadas do jogo (Oleem, nomes de ervas,
+      frutos e sementes com sabor de hebraico, etc.).
+    - Os nomes da equipe nos créditos finais.
+    - HP, MP e LV, que são convenção de jogo no Brasil.
+    - "Familiar" continua "familiar".
+
+  5.2 Sistema de magias
+
+    No original o nome da magia diz a classe pela consoante (L- alvo,
+    D- suporte, N- área) e o elemento pela vogal (o vento, e gelo, a fogo):
+    LaGrave, DeoHeal, NoaBreath... Em português a lógica foi invertida para
+    ficar legível: CONSOANTE = ELEMENTO (Vento, Gelo, Calor) e VOGAL = CLASSE
+    (a = alvo, e = escudo/suporte, o = onda/área), com uma raiz em português:
+
+      LaGrave -> CaFúria     DeoHeal -> VeVida     NoaBreath -> VoRajada
+      LeSleep -> GaSonho     DeoWall -> VeMuro     Poison -> Peçonha
+
+    O jogador que conhece o sistema original reconhece o padrão; quem não
+    conhece entende o efeito pelo nome.
+
+  5.3 Vozes e sotaques
+
+    - Fon fala em dialeto de Kansai no japonês. Virou um malandro carioca
+      leve ("meu camarada", "sangue bom").
+    - Fur, também de Kansai, ficou caipira leve. A piada dela de tentar
+      falar "o português certinho" foi mantida.
+    - Dar ganhou o tique "viu-viu" no fim das frases, para ter uma voz
+      própria e não se confundir com os outros.
+    - Barry fala devagar e gagueja, como no japonês (no inglês isso some).
+    - Sons e reações não falados vão entre asteriscos: *snif*, *resmungo*.
+
+  5.4 Adaptações (original -> tradução)
+
+    Wookie Wookie Pool (ウキウキプール) -> Piscina Oba-Oba
+        O nome é empolgação pura; o bordão do Wotta virou "Oba-oba!".
+    Puffy lips (たらこくちびる, apelido da Selfi para o herói) -> Boca de Pato
+        O literal em português ("beiçudo") teria conotação ofensiva.
+    Octopus ball -> takoyaki
+        O jogo cita o bolinho de polvo várias vezes; usamos o nome real. No
+        Livro dos Monstros, o TAKOPOO "dá um ótimo takoyaki".
+    "I wanna be stronger" (オラ、もっともっと強くなりてぇ) -> "Oi! Quero ficar
+        mais forte!"
+        No japonês o herói imita o Goku. Usamos o "Oi!" da dublagem
+        brasileira, sem citar o nome.
+    Flex! (ムキッ, bordão dos irmãos musculosos) -> Muque!
+    Dodo (ド坊, nome artístico que o Fon dá ao herói) -> Dodô
+    Sandsand (サンドサンド, sanduíche de peixe-areia) -> Sanduareia
+    Niwawa (ニワワ, a ave do espetinho) -> Cocoró
+    Chappy (bicho de pelúcia da Cherrl) -> Fofucho
+    Mallet (小槌, martelo que encolhe) -> Martelinho
+    Quack the Duck -> Pato Quack; "GAA the ducky" -> patinho Quá-quá
+    Haruka / Dokoka (lugares que a Mia inventa: "longe" / "algum lugar")
+        -> Cafundó / Lugar Nenhum
+    Umibouzu (海坊主, "monstro marinho" e também "moleque careca")
+        -> careca-do-mar
+    Running Boss, Okuchi Chuck... (cavalos da corrida) -> nomes adaptados
+        (Chefão Veloz...): no japonês são trocadilhos.
+    Geropita (fruto que faz o MP ir embora) -> Vomipita
+    Soul Shooter (golpe do Guy) -> Disparo da Alma
+    Unidades inventadas キロン / グラムン -> quilos / gramas
+    Love for Loli (romance que a Mia lê) -> A Moça da Biblioteca
+    Livro dos Monstros: "King of the Monsters" -> Rei dos Monstros (o
+        apelido do Godzilla no Brasil também); "Hit-A-Mole" -> jogo do
+        "Acerte a Toupeira".
+    Lugares da cidade: Monster Hut -> Estábulo, Fortune House ->
+        Cartomante, General Store -> Armazém, Blacksmith -> Ferreiro, etc.
+
+  5.5 Interface
+
+    - Golpes especiais dos monstros seguem o molde das magias compostas:
+      Flame Sword -> Espada Fogo, Wind Cutter -> Corta-Vento, Earth Shaker
+      -> Treme-Terra, Dark Wave -> Onda Breu.
+    - Status: Anorexia -> fastio; Brainwash -> domínio.
+    - Itens não identificados têm cor + tipo em português (Erva Anil, Fruto
+      Celeste, Orbe Cinza...), como no japonês, que o inglês deixava sem
+      tradução.
+    - Menu da Torre: Itens, Seleção, Fila, Fusão, Comando, Na Mão, No Chão.
+    - Corrida: TICKET -> APOSTA; a plaquinha do locutor ("Narrat" no inglês,
+      cortada pelo limite de 6 letras) -> "Locut.".
+    - Botão DIC da tela de nome: as sugestões inventadas ficaram como estão;
+      só as que são palavra em inglês ganharam versão (Snore/Yawn/Drool ->
+      Ronco/Bocejo/Baba, Daisy/Rose -> Margô/Rosa, Duke -> Duque...).
+    - Minijogos: GAME OVER -> FIM DE JOGO, SCORE -> PONTOS, HIT -> ACERTO,
+      LAP -> VOLTA. Um "BET 00000" que existe no disco ficou em inglês: o
+      jogo não o usa em lugar nenhum.
+
+================================================================================
+ 6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
+================================================================================
+
+  - Na fonte pequena do HUD e do menu de opções, as letras acentuadas
+    (Á Ã Ç Í Õ Ú) ficam um pouco mais baixas que as outras: a célula tem
+    8x8 pixels e o acento precisava de espaço.
+  - O andar da Torre aparece como "1A" (A de andar) na faixa de entrada,
+    mas a caixinha do canto do HUD ainda mostra "1F". Fica para a v1.1.
+  - Algumas plaquinhas de nome só aceitam 6 letras, como no inglês
+    ("Locut.").
+  - Os nomes de monstro têm no máximo 7 letras; os de item seguem o
+    tamanho do original.
+  - O "Press" piscando no rodapé das opções é do jogo original ("PRESSIONE"
+    pisca da mesma forma).
+
+  Testado no DuckStation, do começo a vários pontos da Torre e da cidade.
+  O jogo ainda não foi zerado com a tradução (ver seção 8).
+  Não foi testado em console real, Mednafen/Beetle PSX ou ePSXe. Se você
+  testar, conte como foi.
+
+  Achou um erro, um texto cortado ou um travamento? Mande:
+    - onde estava e o que fez antes;
+    - se puder, um print e um save do cartão de memória ou do emulador.
+
+================================================================================
+ 7. DETALHES TÉCNICOS
+================================================================================
+
+  Para quem gosta de saber como foi feito:
+
+  - Base: a descompilação "azure" de Azure Dreams (USA), que documenta o
+    formato dos arquivos, o motor de texto e as tabelas de ponteiros.
+  - O texto usa Shift-JIS de largura cheia. Os acentos foram mapeados em
+    códigos SJIS livres, com a rotina de desenho da fonte alterada.
+  - As tabelas de texto foram reempacotadas e os ponteiros recalculados;
+    o que não cabia foi para funções mortas do executável (sempre
+    carregadas na memória).
+  - Gráficos regravados no formato do jogo (LZ da Konami reproduzido byte a
+    byte, para caber no espaço original).
+  - Vídeo de abertura: só a faixa da legenda foi recodificada, quadro a
+    quadro, no mesmo número de setores (jPSXdec).
+  - Imagem final montada com mkpsxiso, com as LBAs originais. O tamanho do
+    .bin é o mesmo do original.
+
+================================================================================
+ 8. USO DE INTELIGÊNCIA ARTIFICIAL
+================================================================================
+
+  Esta tradução foi feita com ajuda de modelos de IA, sob direção e revisão
+  humana. Para ser transparente com quem joga e com a cena, a divisão de
+  trabalho foi esta:
+
+  Claude Opus (Anthropic)
+    - Primeira versão da tradução, em lotes, com o inglês e o japonês do
+      disco lado a lado e o glossário do projeto como regra.
+    - Propostas de adaptação (piadas, sotaques, referências), sempre com
+      opções e o original ao lado, para decisão humana.
+    - Engenharia reversa e ferramentas: extração e reinserção do texto,
+      ponteiros, fonte com acentos, gráficos, legendas do vídeo e patches.
+
+  Gemini (Google)
+    - Segunda opinião: revisão de parte dos lotes de texto, apontando erros,
+      inconsistências e trechos estranhos. Cada apontamento foi conferido
+      antes de ser aplicado.
+
+  Revisão humana (Epion)
+    - Todas as decisões de adaptação e o glossário; leitura e correção dos
+      lotes; testes no emulador, com os problemas achados levados de volta
+      para correção.
+    - A revisão NÃO é total: o jogo ainda não foi zerado com a tradução.
+      Andares altos da Torre, eventos do fim e os créditos finais não foram
+      vistos em jogo. É por isso que relatos de erro são tão bem-vindos
+      (seção 6).
+
+================================================================================
+ 9. CRÉDITOS E AGRADECIMENTOS
+================================================================================
+
+  SETOR 16
+
+    Epion ........ direção do projeto, revisão, decisões de adaptação,
+                   glossário e testes
+
+    Com apoio de Claude Opus (Anthropic) e Gemini (Google); ver seção 8.
+
+  AGRADECIMENTOS
+
+    forestbelton e colaboradores ... descompilação "azure" (Azure Dreams)
+    m35 ............................ jPSXdec
+    Lameguy64 ...................... mkpsxiso / dumpsxiso
+    Stenzek e colaboradores ........ DuckStation
+    Konami / KCET .................. pelo jogo
+
+================================================================================
+ 10. HISTÓRICO DE VERSÕES
+================================================================================
+
+  v1.0 (26/11/2026)
+    - Primeira versão pública. Tradução completa.
+
+================================================================================
+ 11. AVISO LEGAL
+================================================================================
+
+  Esta é uma tradução de fã, sem fins lucrativos e sem relação com a Konami.
+  Azure Dreams é marca da Konami; todos os direitos do jogo pertencem a ela.
+
+  Este pacote contém só o patch: nenhum arquivo do jogo. Não pedimos nem
+  distribuímos imagens do jogo. Use o patch com um disco que você tenha.
+
+  O patch é livre para distribuição, desde que inalterado e com este
+  LEIAME. Não venda.
+
+================================================================================
+                              Setor 16 · 2026
+================================================================================
