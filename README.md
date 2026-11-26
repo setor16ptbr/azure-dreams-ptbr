@@ -1,3 +1,5 @@
+![Azure Dreams — Tradução PT-BR · Setor 16](docs/img/banner.jpg)
+
 # Azure Dreams — Tradução PT-BR
 
 Tradução completa de **Azure Dreams** (PlayStation, Konami, 1998) para o
