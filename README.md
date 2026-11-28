@@ -33,7 +33,7 @@ Você precisa da imagem americana **Azure Dreams (USA) [SLUS-00614]**, em
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.bin`, 298.576.992 bytes) | `7B0C5F60` | `fab68454be5e4e48f7a43ac797cc8c47325c6a20` |
-| Traduzida v1.0 | `A8CFA496` | `a2e880d6366c0147cf770b7f3cd8f00fc34ab7bb` |
+| Traduzida v1.1 | `38D488E3` | `579227e4bc5646632ace31a7d9cb93df51050238` |
 
 Aplique o `.xdelta` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador), o Delta Patcher ou o `xdelta3`. Também há um `.ppf` para

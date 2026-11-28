@@ -12,8 +12,8 @@
 ================================================================================
 
                     AZURE DREAMS - PORTUGUÊS DO BRASIL
-                              versão 1.0
-                         26 de novembro de 2026
+                              versão 1.1
+                         28 de novembro de 2026
 
 ================================================================================
  ÍNDICE
@@ -104,7 +104,7 @@
   O pacote traz o mesmo patch em dois formatos. Use um só.
 
   a) xdelta (recomendado)
-     Arquivo: Azure Dreams (USA) [PT-BR v1.0] (Setor 16).xdelta
+     Arquivo: Azure Dreams (USA) [PT-BR v1.1] (Setor 16).xdelta
 
      - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
        Escolha o .bin original em "ROM file", o .xdelta em "Patch file" e
@@ -113,11 +113,11 @@
        "XDelta patch", clique em "Apply patch".
      - Na linha de comando:
          xdelta3 -d -s "Azure Dreams.bin" \
-           "Azure Dreams (USA) [PT-BR v1.0] (Setor 16).xdelta" \
+           "Azure Dreams (USA) [PT-BR v1.1] (Setor 16).xdelta" \
            "Azure Dreams PT-BR.bin"
 
   b) PPF 3.0 (formato clássico do PlayStation)
-     Arquivo: Azure Dreams (USA) [PT-BR v1.0] (Setor 16).ppf
+     Arquivo: Azure Dreams (USA) [PT-BR v1.1] (Setor 16).ppf
 
      - Rom Patcher JS (como acima) ou PPF-O-Matic 3.
      - Atenção: o PPF grava em cima do arquivo. Faça uma cópia do .bin antes.
@@ -125,8 +125,8 @@
   Depois de aplicar:
 
     O .bin traduzido deve ter:
-      CRC32 : A8CFA496
-      SHA-1 : a2e880d6366c0147cf770b7f3cd8f00fc34ab7bb
+      CRC32 : 38D488E3
+      SHA-1 : 579227e4bc5646632ace31a7d9cb93df51050238
 
     O .cue precisa apontar para o .bin traduzido. Se você mudou o nome do
     arquivo, abra o .cue num editor de texto e troque o nome na linha FILE:
@@ -136,7 +136,7 @@
           INDEX 01 00:00:00
 
     Abra o .cue no emulador. A tela de título deve mostrar "Novo Jogo /
-    Continuar / Opções" e, abaixo do logo, "Português do Brasil · v1.0".
+    Continuar / Opções" e, abaixo do logo, "Português do Brasil · v1.1".
 
   Saves do cartão de memória da versão americana funcionam na tradução.
   Evite carregar save states (estados salvos do emulador) feitos na versão
@@ -235,6 +235,12 @@
       Celeste, Orbe Cinza...), como no japonês, que o inglês deixava sem
       tradução.
     - Menu da Torre: Itens, Seleção, Fila, Fusão, Comando, Na Mão, No Chão.
+      O comando de segurar o item na mão ("Have") é "Pegar".
+    - Dinheiro: o jogo inteiro chama a moeda de Gold, que virou Ouro; por
+      isso as quantias no HUD e nas janelas de ouro aparecem com O ("16O")
+      no lugar do G.
+    - Status: ATK -> ATQ, MAX -> MÁX; MISS!! -> ERROU!; LV UP!! / LV DOWN
+      -> LV + / LV -.
     - Corrida: TICKET -> APOSTA; a plaquinha do locutor ("Narrat" no inglês,
       cortada pelo limite de 6 letras) -> "Locut.".
     - Botão DIC da tela de nome: as sugestões inventadas ficaram como estão;
@@ -251,8 +257,6 @@
   - Na fonte pequena do HUD e do menu de opções, as letras acentuadas
     (Á Ã Ç Í Õ Ú) ficam um pouco mais baixas que as outras: a célula tem
     8x8 pixels e o acento precisava de espaço.
-  - O andar da Torre aparece como "1A" (A de andar) na faixa de entrada,
-    mas a caixinha do canto do HUD ainda mostra "1F". Fica para a v1.1.
   - Algumas plaquinhas de nome só aceitam 6 letras, como no inglês
     ("Locut.").
   - Os nomes de monstro têm no máximo 7 letras; os de item seguem o
@@ -341,6 +345,22 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v1.1 (28/11/2026)
+    - Andar da Torre: a caixinha do HUD agora mostra "1A", como a faixa de
+      entrada.
+    - Dinheiro com O de Ouro no HUD da Torre, nas moedas que sobem no mapa
+      e nas janelas de ouro da cidade.
+    - "SAIR?" da Torre abre com o cursor no "Não".
+    - Status com ATQ e MÁX (cidade e Torre); MISS!! -> ERROU!; LV + e LV -
+      quando o nível sobe ou desce no mapa.
+    - Rótulos dos botões da Torre em português (COMANDO, FILA, VOLTAR,
+      AQUECER, SAIR, DAR).
+    - Comando de segurar o item na mão: "Itens" -> "Pegar" (não se confunde
+      mais com a opção Itens).
+    - Loja: rodapé "Fechar (△ botão)", que serve para comprar e vender.
+    - Nomes das cores dos ovos com inicial maiúscula; ajuste numa fala do
+      Nico (piada da doninha).
 
   v1.0 (26/11/2026)
     - Primeira versão pública. Tradução completa.
