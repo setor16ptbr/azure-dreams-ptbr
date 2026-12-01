@@ -1,4 +1,4 @@
-![Azure Dreams — Tradução PT-BR · Setor 16](docs/img/banner.jpg)
+![Azure Dreams — Tradução PT-BR · Setor 16](docs/img/capa.jpg)
 
 # Azure Dreams — Tradução PT-BR
 
