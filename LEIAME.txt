@@ -12,8 +12,8 @@
 ================================================================================
 
                     AZURE DREAMS - PORTUGUÊS DO BRASIL
-                              versão 1.1
-                         28 de novembro de 2026
+                              versão 1.2
+                          6 de dezembro de 2026
 
 ================================================================================
  ÍNDICE
@@ -104,7 +104,7 @@
   O pacote traz o mesmo patch em dois formatos. Use um só.
 
   a) xdelta (recomendado)
-     Arquivo: Azure Dreams (USA) [PT-BR v1.1] (Setor 16).xdelta
+     Arquivo: Azure Dreams (USA) [PT-BR v1.2] (Setor 16).xdelta
 
      - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
        Escolha o .bin original em "ROM file", o .xdelta em "Patch file" e
@@ -113,11 +113,11 @@
        "XDelta patch", clique em "Apply patch".
      - Na linha de comando:
          xdelta3 -d -s "Azure Dreams.bin" \
-           "Azure Dreams (USA) [PT-BR v1.1] (Setor 16).xdelta" \
+           "Azure Dreams (USA) [PT-BR v1.2] (Setor 16).xdelta" \
            "Azure Dreams PT-BR.bin"
 
   b) PPF 3.0 (formato clássico do PlayStation)
-     Arquivo: Azure Dreams (USA) [PT-BR v1.1] (Setor 16).ppf
+     Arquivo: Azure Dreams (USA) [PT-BR v1.2] (Setor 16).ppf
 
      - Rom Patcher JS (como acima) ou PPF-O-Matic 3.
      - Atenção: o PPF grava em cima do arquivo. Faça uma cópia do .bin antes.
@@ -125,8 +125,8 @@
   Depois de aplicar:
 
     O .bin traduzido deve ter:
-      CRC32 : 38D488E3
-      SHA-1 : 579227e4bc5646632ace31a7d9cb93df51050238
+      CRC32 : 80816206
+      SHA-1 : 007fe10a3c899eb2b25a54135c22f856432a8aa1
 
     O .cue precisa apontar para o .bin traduzido. Se você mudou o nome do
     arquivo, abra o .cue num editor de texto e troque o nome na linha FILE:
@@ -136,7 +136,7 @@
           INDEX 01 00:00:00
 
     Abra o .cue no emulador. A tela de título deve mostrar "Novo Jogo /
-    Continuar / Opções" e, abaixo do logo, "Português do Brasil · v1.1".
+    Continuar / Opções" e, abaixo do logo, "Português do Brasil · v1.2".
 
   Saves do cartão de memória da versão americana funcionam na tradução.
   Evite carregar save states (estados salvos do emulador) feitos na versão
@@ -161,7 +161,6 @@
     - Monsbaiya e as palavras inventadas do jogo (Oleem, nomes de ervas,
       frutos e sementes com sabor de hebraico, etc.).
     - Os nomes da equipe nos créditos finais.
-    - HP, MP e LV, que são convenção de jogo no Brasil.
     - "Familiar" continua "familiar".
 
   5.2 Sistema de magias
@@ -215,7 +214,7 @@
         -> careca-do-mar
     Running Boss, Okuchi Chuck... (cavalos da corrida) -> nomes adaptados
         (Chefão Veloz...): no japonês são trocadilhos.
-    Geropita (fruto que faz o MP ir embora) -> Vomipita
+    Geropita (fruto que faz o PM ir embora) -> Vomipita
     Soul Shooter (golpe do Guy) -> Disparo da Alma
     Unidades inventadas キロン / グラムン -> quilos / gramas
     Love for Loli (romance que a Mia lê) -> A Moça da Biblioteca
@@ -240,7 +239,9 @@
       isso as quantias no HUD e nas janelas de ouro aparecem com O ("16O")
       no lugar do G.
     - Status: ATK -> ATQ, MAX -> MÁX; MISS!! -> ERROU!; LV UP!! / LV DOWN
-      -> LV + / LV -.
+      -> NV + / NV -.
+    - Siglas: HP -> PV (pontos de vida), MP -> PM (pontos de magia), LV -> NV
+      (nível), no texto e nos rótulos desenhados do HUD.
     - Corrida: TICKET -> APOSTA; a plaquinha do locutor ("Narrat" no inglês,
       cortada pelo limite de 6 letras) -> "Locut.".
     - Botão DIC da tela de nome: as sugestões inventadas ficaram como estão;
@@ -345,6 +346,13 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v1.2 (06/12/2026)
+    - Siglas em português: HP -> PV, MP -> PM e LV -> NV, nas falas, nas
+      descrições de itens, no registro de mensagens e nos rótulos
+      desenhados do HUD (janela de status, medidor e o "NV +" que sobe ao
+      subir de nível).
+    - Tela de salvar: o rótulo "Save" virou "Grava".
 
   v1.1 (28/11/2026)
     - Andar da Torre: a caixinha do HUD agora mostra "1A", como a faixa de
